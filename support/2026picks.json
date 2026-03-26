@@ -1,0 +1,39 @@
+[
+{ "manager": "Jimmy", "picks": [
+{ "stat": "HR", "players": [
+{"name":"Kyle Schwarber","key_mlbam":656941,"team_id":"PHI","price":39},
+{"name":"Cal Raleigh","key_mlbam":663728,"team_id":"SEA","price":38},
+{"name":"Eugenio Suárez","key_mlbam":553993,"team_id":"CIN","price":33},
+{"name":"Seiya Suzuki","key_mlbam":673548,"team_id":"CHC","price":22},
+{"name":"Mike Trout","key_mlbam":545361,"team_id":"LAA","price":19},
+{"name":"Jac Caglianone","key_mlbam":695506,"team_id":"KCR","price":15},
+{"name":"Daylen Lile","key_mlbam":695734,"team_id":"WSN","price":10},
+{"name":"Jeremiah Jackson","key_mlbam":669236,"team_id":"BAL","price":6},
+{"name":"Connor Wong","key_mlbam":657136,"team_id":"BOS","price":5},
+{"name":"Enrique Hernández","key_mlbam":571771,"team_id":"LAD","price":4},
+{"name":"Travis Bazzana","key_mlbam":683953,"team_id":"CLE","price":4},
+{"name":"Michael Conforto","key_mlbam":624424,"team_id":"CHC","price":3},
+{"name":"Rece Hinds","key_mlbam":677956,"team_id":"CIN","price":2},
+] },
+{"stat": "SB", "players": [
+{"name":"Chandler Simpson","key_mlbam":802415,"team_id":"TBR","price":32},
+{"name":"Brice Turang","key_mlbam":668930,"team_id":"MIL","price":26},
+{"name":"Luisangel Acuña","key_mlbam":682668,"team_id":"CHW","price":18},
+{"name":"Sal Frelick","key_mlbam":686217,"team_id":"MIL","price":13},
+{"name":"JJ Wetherholt","key_mlbam":802139,"team_id":"STL","price":11},
+{"name":"Jorge Mateo","key_mlbam":622761,"team_id":"ATL","price":10},
+{"name":"Heliot Ramos","key_mlbam":671218,"team_id":"SFG","price":6},
+{"name":"Brandon Lockridge","key_mlbam":663604,"team_id":"MIL","price":4},
+] },
+{ "stat": "SO", "players": [
+{"name":"Logan Gilbert","key_mlbam":669302,"team_id":"SEA","price":182},
+{"name":"Blake Snell","key_mlbam":605483,"team_id":"LAD","price":174},
+{"name":"Shota Imanaga","key_mlbam":684007,"team_id":"CHC","price":141},
+{"name":"Jeff Hoffman","key_mlbam":656546,"team_id":"TOR","price":77},
+{"name":"Daniel Palencia","key_mlbam":694037,"team_id":"CHC","price":75},
+{"name":"Robert Gasser","key_mlbam":688107,"team_id":"MIL","price":72},
+{"name":"Gabe Speier","key_mlbam":642100,"team_id":"SEA","price":66},
+{"name":"Packy Naughton","key_mlbam":676050,"team_id":"STL","price":13}
+] }
+] },
+  ]
