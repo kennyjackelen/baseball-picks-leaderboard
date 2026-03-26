@@ -17,8 +17,7 @@
 { "name": "Blaze Alexander", "key_mlbam": "677942", "team_id": "ARI", "price": 1 },
 { "name": "Miguel Vargas", "key_mlbam": "678246", "team_id": "LAD", "price": 1 }
 ] },
-{
-"stat": "SB", "players": [
+{"stat": "SB", "players": [
 { "name": "Anthony Volpe", "key_mlbam": "683011", "team_id": "NYY", "price": 21 },
 { "name": "Willi Castro", "key_mlbam": "650489", "team_id": "MIN", "price": 18 },
 { "name": "José Caballero", "key_mlbam": "676609", "team_id": "TBR", "price": 16 },
